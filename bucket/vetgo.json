@@ -1,16 +1,16 @@
 {
-    "version": "0.3.31-fork.17",
+    "version": "0.3.31-fork.18",
     "description": "Run coding agents on your own boxes: the berth CLI and laptop agent (Vetgo, a fork of Shipyard)",
     "homepage": "https://github.com/tinhthanh/shipyard",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tinhthanh/shipyard/releases/download/v0.3.31-fork.17/berth-windows-amd64.zip",
-            "hash": "2b58117d7ba96b66efd4e64777a0c2e5624947001a86f0f8d911b9f127a83479"
+            "url": "https://github.com/tinhthanh/shipyard/releases/download/v0.3.31-fork.18/berth-windows-amd64.zip",
+            "hash": "3dce86347ce29d6184826f7b9511837921aa85bbb91072ca62dca099f38ebfb7"
         },
         "arm64": {
-            "url": "https://github.com/tinhthanh/shipyard/releases/download/v0.3.31-fork.17/berth-windows-arm64.zip",
-            "hash": "f08afdb7fb206a3240b45f0fbacc0e695056241c7a62ccd54229c789f6689163"
+            "url": "https://github.com/tinhthanh/shipyard/releases/download/v0.3.31-fork.18/berth-windows-arm64.zip",
+            "hash": "6e26979296c5a3989ae796c38df9b2e9d1fa35f070b6b0f42f3342ca6fff1852"
         }
     },
     "bin": "berth.exe",
